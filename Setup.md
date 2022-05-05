@@ -1,5 +1,3 @@
-# Setup
-
 ## Required
 * Node.js v16
 * yarn CLI
