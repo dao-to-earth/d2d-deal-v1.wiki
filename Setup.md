@@ -10,7 +10,7 @@
 * $ yarn preview (for prod preview)
 
 You can check more commands in the scripts in package.json.<br />
-About .env, there's .env.example for reference but only for using hardhat you just have to API keys.
+About .env, there's .env.example for reference but only for using hardhat you just have to set API keys and your private key.
 If you run and got errors please contract @aiinkiestism or @st2dii0.
 
 
