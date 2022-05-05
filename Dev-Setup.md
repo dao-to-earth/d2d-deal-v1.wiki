@@ -2,6 +2,7 @@
 
 ## Required
 * Node.js v16
+* yarn CLI
 
 ## Setup and Run
 * Clone or fork
